@@ -1,0 +1,15 @@
+name: coqui-tts-api
+type: service
+region: us-east-1
+plan: free
+env:
+  - key: PORT
+    value: "3000"
+  - key: NODE_ENV
+    value: production
+routes:
+  - path: /
+    port: 3000
+build:
+  type: node
+  command: npm install
